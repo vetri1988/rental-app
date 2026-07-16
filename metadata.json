@@ -1,0 +1,6 @@
+{
+  "name": "SP Network ERP",
+  "description": "Full-stack enterprise ERP application for SP Network (SP COMPUTER) specializing in computer and laptop rentals, sales, asset tracking, delivery challans, returnable DCs, service management, and invoicing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

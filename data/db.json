@@ -1,0 +1,933 @@
+{
+  "users": [
+    {
+      "id": "usr-1",
+      "username": "admin",
+      "role": "Admin",
+      "fullName": "Suresh Kumar",
+      "email": "suresh@spcomputer.net",
+      "phone": "9841770681",
+      "status": "Active"
+    },
+    {
+      "id": "usr-2",
+      "username": "accounts",
+      "role": "Accounts",
+      "fullName": "Ramesh Sharma",
+      "email": "accounts@spcomputer.net",
+      "phone": "9812345670",
+      "status": "Active"
+    },
+    {
+      "id": "usr-3",
+      "username": "sales",
+      "role": "Sales",
+      "fullName": "Vijay Prasad",
+      "email": "sales@spcomputer.net",
+      "phone": "9812345671",
+      "status": "Active"
+    },
+    {
+      "id": "usr-4",
+      "username": "service",
+      "role": "Service",
+      "fullName": "Anand Selvam",
+      "email": "service@spcomputer.net",
+      "phone": "9812345672",
+      "status": "Active"
+    }
+  ],
+  "settings": {
+    "companyName": "SP COMPUTER (SP Network)",
+    "gstin": "33ASTPD3758R1ZX",
+    "address": "No 56/57, First Floor, Shop No 2, 10th Street, Sowrastra Nagar, Choolaimedu, Chennai - 600094.",
+    "phone": "9841770681",
+    "email": "suresh@spcomputer.net",
+    "website": "www.spcomputer.net",
+    "bankName": "INDIAN OVERSEAS BANK",
+    "accountName": "SP COMPUTER",
+    "accountNo": "130802000010528",
+    "ifscCode": "IOBA0001308",
+    "branch": "CHOOLAIMEDU-CHENNAI(1308)",
+    "invoiceFooter": "#This is a system generated document, No signature required.",
+    "termsAndConditions": [
+      "Goods once sold cannot be taken back or exchanged. Invoice once made cannot be modified or cancelled.",
+      "Repairs / Replacement subject to manufacturer policy. Warranty void on product if mishandled / burnt / physically damaged.",
+      "The entire responsibility of the products will be of your organization i.e. any Breakage / Theft / Burnt shall be charged extra at actual.",
+      "In case of damage and burnt the amount will be informed after inspection of the product.",
+      "Also the rental will be payable till the time of clearance of all repaired/lost payments."
+    ],
+    "defaultTaxRate": 18,
+    "invoicePrefix": "SPC",
+    "quotationPrefix": "SPC-Q",
+    "rentalPrefix": "SPC-RNT",
+    "dcPrefix": "SPC-DC",
+    "rdcPrefix": "SPC-RDC",
+    "financialYear": "26-27",
+    "categories": [
+      "Laptop",
+      "Desktop",
+      "Server",
+      "Accessory"
+    ]
+  },
+  "customers": [
+    {
+      "id": "cust-1",
+      "customerCode": "SPC-CUST-101",
+      "customerName": "D4 Insight Pvt Ltd",
+      "companyName": "D4 Insight",
+      "gstin": "33D4INSIGHT123",
+      "pan": "ABCDE1234F",
+      "address": "RMZ Phase 2, Chennai",
+      "shippingAddress": "RMZ Phase 2, Chennai, Tamil Nadu",
+      "billingAddress": "RMZ Phase 2, Chennai, Tamil Nadu",
+      "contactPerson": "Mr. Mahendran",
+      "phone": "9123456780",
+      "email": "mahendran@d4insight.com",
+      "paymentTerms": "100% Advance along with PO",
+      "creditLimit": 500000,
+      "status": "Active",
+      "remarks": "Premium rental customer",
+      "documents": []
+    },
+    {
+      "id": "cust-2",
+      "customerCode": "SPC-CUST-102",
+      "customerName": "Hadron Infra Project Pvt Ltd",
+      "companyName": "Hadron Infra",
+      "gstin": "33HADRON45678",
+      "pan": "FGHIJ5678K",
+      "address": "Anna Nagar, Chennai",
+      "shippingAddress": "Anna Nagar, Chennai, Tamil Nadu",
+      "billingAddress": "Anna Nagar, Chennai, Tamil Nadu",
+      "contactPerson": "Mr. Vishnu",
+      "phone": "9123456781",
+      "email": "vishnu@hadroninfra.com",
+      "paymentTerms": "100% Advance from the date of invoice",
+      "creditLimit": 200000,
+      "status": "Active",
+      "remarks": "Regular laptop rentals and supply",
+      "documents": []
+    }
+  ],
+  "vendors": [
+    {
+      "id": "vend-1",
+      "vendorName": "TL Distributors",
+      "companyName": "TL Systems",
+      "gstin": "33TLDIST1234",
+      "pan": "TLPAN1234E",
+      "address": "Mount Road, Chennai",
+      "contactPerson": "Mr. Suresh TL",
+      "phone": "9841122334",
+      "email": "sureshtl@tldistributors.com",
+      "paymentDetails": "Bank Transfer, 30 Days Credit",
+      "status": "Active"
+    },
+    {
+      "id": "vend-2",
+      "vendorName": "Hadron Systems",
+      "companyName": "Hadron Dist",
+      "gstin": "33HADRON9988",
+      "pan": "HADP1234X",
+      "address": "T Nagar, Chennai",
+      "contactPerson": "Mr. Rajesh",
+      "phone": "9841122335",
+      "email": "rajesh@hadronsystems.com",
+      "paymentDetails": "Advance Payment",
+      "status": "Active"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ast-1",
+      "assetId": "SPC-AST-0001",
+      "barcode": "SPC-B-0001",
+      "qrCode": "SPC-Q-0001",
+      "category": "Laptop",
+      "brand": "HP",
+      "model": "ProBook 440 G11",
+      "serialNumber": "1N45370LQ7",
+      "biosSerialNumber": "1N45370LQ7",
+      "processor": "Intel Core Ultra 5-125U",
+      "ram": "16GB DDR5 - 5600",
+      "storage": "512GB SSD",
+      "graphics": "Intel Integrated Graphics",
+      "operatingSystem": "Windows 11 Pro",
+      "purchaseVendorId": "vend-1",
+      "purchaseInvoice": "PO-49214",
+      "purchaseDate": "2025-06-25",
+      "purchaseCost": 45000,
+      "sellingPrice": 58000,
+      "rentalPrice": 3800,
+      "currentLocation": "Rented - Hadron Infra",
+      "condition": "Good",
+      "warrantyExpiry": "2026-06-25",
+      "amcInfo": "",
+      "status": "Rented",
+      "remarks": "On rental at Hadron Infra Project"
+    },
+    {
+      "id": "ast-2",
+      "assetId": "SPC-AST-0002",
+      "barcode": "SPC-B-0002",
+      "qrCode": "SPC-Q-0002",
+      "category": "Laptop",
+      "brand": "HP",
+      "model": "ProBook 440 G11",
+      "serialNumber": "1N45370LDC",
+      "biosSerialNumber": "1N45370LDC",
+      "processor": "Intel Core Ultra 5-125U",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "graphics": "Intel Integrated",
+      "operatingSystem": "Windows 11 Pro",
+      "purchaseVendorId": "vend-1",
+      "purchaseCost": 45000,
+      "sellingPrice": 58000,
+      "rentalPrice": 3800,
+      "currentLocation": "Rented - D4 Insight Pvt Ltd",
+      "condition": "Excellent",
+      "status": "Rented",
+      "remarks": "Ready for rental"
+    },
+    {
+      "id": "ast-3",
+      "assetId": "SPC-AST-0003",
+      "barcode": "SPC-B-0003",
+      "qrCode": "SPC-Q-0003",
+      "category": "Laptop",
+      "brand": "HP",
+      "model": "EliteBook 840 G5",
+      "serialNumber": "5CG84547DQ",
+      "biosSerialNumber": "5CG84547DQ",
+      "processor": "Intel Core i7 8th Gen",
+      "ram": "8GB DDR4",
+      "storage": "256GB SSD",
+      "graphics": "Intel HD",
+      "operatingSystem": "Windows 11 Pro",
+      "purchaseVendorId": "vend-2",
+      "purchaseCost": 25000,
+      "sellingPrice": 32000,
+      "rentalPrice": 3000,
+      "currentLocation": "Rented - D4 Insight",
+      "condition": "Good",
+      "status": "Rented",
+      "remarks": "On rental at D4 Insight"
+    },
+    {
+      "id": "ast-4",
+      "assetId": "SPC-AST-0004",
+      "barcode": "SPC-B-0004",
+      "qrCode": "SPC-Q-0004",
+      "category": "Workstation",
+      "brand": "HP",
+      "model": "Z2 Tower G11",
+      "serialNumber": "5CG9208225",
+      "biosSerialNumber": "5CG9208225",
+      "processor": "Intel Core Ultra 9 (285K) / 3.70GHz",
+      "ram": "64GB DDR5 (32GB x 2)",
+      "storage": "1TB PCIe NVMe SSD",
+      "graphics": "NVIDIA GeForce RTX 5080 (16GB)",
+      "operatingSystem": "Windows 11 Pro",
+      "purchaseVendorId": "vend-1",
+      "purchaseCost": 150000,
+      "sellingPrice": 195000,
+      "rentalPrice": 12000,
+      "currentLocation": "Store - Repair Shop",
+      "condition": "Needs diagnosis",
+      "status": "Repair",
+      "remarks": "Reported blank screen"
+    },
+    {
+      "assetId": "SPC-AST-1005",
+      "barcode": "SPC-B-1005",
+      "qrCode": "SPC-Q-1005",
+      "category": "Laptop",
+      "brand": "Lenovo",
+      "model": "Thinkpad14",
+      "serialNumber": "5RT786U78",
+      "biosSerialNumber": "12H8567YT",
+      "processor": "Intel core i5",
+      "ram": "16GB",
+      "storage": "512 SSD",
+      "graphics": "",
+      "operatingSystem": "Windows 11",
+      "purchaseVendorId": "vend-2",
+      "purchaseInvoice": "inv123",
+      "purchaseDate": "2026-07-08",
+      "purchaseCost": 2500,
+      "sellingPrice": 0,
+      "rentalPrice": 3000,
+      "currentLocation": "Store - Chennai",
+      "condition": "Good",
+      "warrantyExpiry": "",
+      "amcInfo": "",
+      "status": "Available",
+      "remarks": "Taken for stock",
+      "acquisitionType": "Purchased",
+      "id": "ast-1783607578198"
+    }
+  ],
+  "rentals": [
+    {
+      "id": "rnt-1",
+      "rentalNo": "SPC-RNT/26-27/001",
+      "customerId": "cust-2",
+      "customerName": "Hadron Infra Project Pvt Ltd",
+      "customerGst": "33HADRON45678",
+      "startDate": "2026-06-01",
+      "endDate": "2026-12-01",
+      "status": "Extended",
+      "items": [
+        {
+          "assetId": "ast-1",
+          "category": "Laptop",
+          "brand": "HP",
+          "model": "ProBook 440 G11",
+          "serialNumber": "1N45370LQ7",
+          "biosSerialNumber": "1N45370LQ7",
+          "configuration": "Core Ultra 5-125U / 16GB DDR5 / 512GB SSD",
+          "rentalRate": 3800
+        }
+      ],
+      "securityDeposit": 10000,
+      "lateFeesRate": 200,
+      "remarks": "Rental contract extended by 30 days.",
+      "billingFrequency": "Monthly",
+      "projectDetails": "Laptop Rental",
+      "extensionDate": "2026-07-09"
+    },
+    {
+      "rentalNo": "SPC-RNT/26-27/002",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "customerGst": "33D4INSIGHT123",
+      "contactPerson": "Mr. Mahendran",
+      "startDate": "2026-07-09",
+      "endDate": "2027-07-08",
+      "status": "Active",
+      "items": [
+        {
+          "assetId": "SPC-AST-0002",
+          "category": "Laptop",
+          "brand": "HP",
+          "model": "ProBook 440 G11",
+          "serialNumber": "1N45370LDC",
+          "biosSerialNumber": "1N45370LDC",
+          "configuration": "Intel Core Ultra 5-125U / 16GB DDR5 / 512GB SSD / Intel Integrated",
+          "rentalRate": 3800
+        }
+      ],
+      "securityDeposit": 0,
+      "lateFeesRate": 200,
+      "remarks": "",
+      "billingFrequency": "Monthly",
+      "projectDetails": "Laptop Rental",
+      "id": "rnt-1783587235210"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "invoiceNo": "SPC/26-27/040",
+      "invoiceDate": "2026-06-29",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai",
+      "shippingAddress": "RMZ Phase 2, Chennai",
+      "customerGst": "33D4INSIGHT123",
+      "buyerPoNo": "49214",
+      "buyerPoDate": "2026-06-25",
+      "despatchedThrough": "BY HAND & COURIER",
+      "destination": "CHENNAI",
+      "projectDetails": "Material Supply",
+      "rentalDuration": "Minimum 1 Month",
+      "type": "Sales",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP ProBook 440 G11 / U5-125U / 16GB DDR5 / 512GB SSD / Win 11 Pro 1 Year Warranty\nSl No: 1N45370LQ7 / 1N45370LDC",
+          "hsnSac": "84713010",
+          "qty": 5,
+          "unit": "Nos",
+          "rate": 100,
+          "amount": 500
+        }
+      ],
+      "taxableValue": 500,
+      "cgstRate": 9,
+      "sgstRate": 9,
+      "igstRate": 0,
+      "cgstAmount": 45,
+      "sgstAmount": 45,
+      "igstAmount": 0,
+      "roundOff": 0,
+      "grandTotal": 590,
+      "amountInWords": "Five Hundred Ninety Rupees Only.",
+      "status": "Unpaid",
+      "receivedAmount": 0
+    },
+    {
+      "id": "inv-2",
+      "invoiceNo": "SPC/26-27/054",
+      "invoiceDate": "2026-06-30",
+      "customerId": "cust-2",
+      "customerName": "Hadron Infra Project Pvt Ltd",
+      "billingAddress": "Anna Nagar, Chennai",
+      "shippingAddress": "Anna Nagar, Chennai",
+      "customerGst": "33HADRON45678",
+      "buyerPoNo": "",
+      "buyerPoDate": "",
+      "despatchedThrough": "BY HAND & COURIER",
+      "destination": "CHENNAI",
+      "projectDetails": "Laptop Rental",
+      "rentalDuration": "From 01-06-26 To 30-06-26",
+      "type": "Rental",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP EliteBook 840 G5 (Sl No: 5CG84547DQ)",
+          "hsnSac": "997315",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 3000,
+          "amount": 3000
+        },
+        {
+          "slNo": 2,
+          "description": "HP ProBook 440 G10 (Sl No: 5CD450B55Z / 5CD450B54B)",
+          "hsnSac": "997315",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 4000,
+          "amount": 16000
+        },
+        {
+          "slNo": 3,
+          "description": "HP ProBook 440 G8 (Sl No: 5CD238JW05) - From 05-07-26 To 31-07-26",
+          "hsnSac": "997315",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 3187.1,
+          "amount": 3187.1
+        },
+        {
+          "slNo": 4,
+          "description": "HP Probook 440 G10 (Sl No: 5CD450B55Z) - Returned From 01-07-26 To 15-07-26",
+          "hsnSac": "997315",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 1935.48,
+          "amount": 1935.48
+        }
+      ],
+      "taxableValue": 24122.58,
+      "cgstRate": 9,
+      "sgstRate": 9,
+      "igstRate": 0,
+      "cgstAmount": 2171.03,
+      "sgstAmount": 2171.03,
+      "igstAmount": 0,
+      "roundOff": 0.36,
+      "grandTotal": 28465,
+      "amountInWords": "Twenty Eight Thousand Four Hundred Sixty Five Rupees Only.",
+      "status": "Paid",
+      "receivedAmount": 28465
+    },
+    {
+      "invoiceNo": "SPC/26-27/003",
+      "invoiceDate": "2026-07-09",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai",
+      "shippingAddress": "RMZ Phase 2, Chennai",
+      "customerGst": "33D4INSIGHT123",
+      "buyerPoNo": "PO-FROM-QUOT",
+      "despatchedThrough": "BY HAND",
+      "destination": "CHENNAI",
+      "projectDetails": "HP Z2 Tower Rental",
+      "rentalDuration": "Minimum 1 Month",
+      "type": "Rental",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP Z2 Tower G11 Workstation Intel Core Ultra 9 64GB Ram / NVIDIA RTX 5080 (16GB)",
+          "hsnSac": "997315",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 100,
+          "amount": 100
+        }
+      ],
+      "taxableValue": 100,
+      "cgstRate": 9,
+      "sgstRate": 9,
+      "igstRate": 0,
+      "cgstAmount": 9,
+      "sgstAmount": 9,
+      "igstAmount": 0,
+      "roundOff": 0,
+      "grandTotal": 118,
+      "amountInWords": "118 Rupees Only.",
+      "status": "Unpaid",
+      "receivedAmount": 0,
+      "id": "inv-1783587710529"
+    },
+    {
+      "invoiceNo": "SPC/26-27/004",
+      "invoiceDate": "2026-07-09",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai",
+      "shippingAddress": "RMZ Phase 2, Chennai",
+      "customerGst": "33D4INSIGHT123",
+      "buyerPoNo": "PO-FROM-QUOT",
+      "despatchedThrough": "BY HAND",
+      "destination": "CHENNAI",
+      "projectDetails": "HP Z2 Tower Rental",
+      "rentalDuration": "Minimum 1 Month",
+      "type": "Rental",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP Z2 Tower G11 Workstation Intel Core Ultra 9 64GB Ram / NVIDIA RTX 5080 (16GB)",
+          "hsnSac": "997315",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 100,
+          "amount": 100
+        }
+      ],
+      "taxableValue": 100,
+      "cgstRate": 9,
+      "sgstRate": 9,
+      "igstRate": 0,
+      "cgstAmount": 9,
+      "sgstAmount": 9,
+      "igstAmount": 0,
+      "roundOff": 0,
+      "grandTotal": 118,
+      "amountInWords": "118 Rupees Only.",
+      "status": "Unpaid",
+      "receivedAmount": 0,
+      "id": "inv-1783587712141"
+    },
+    {
+      "invoiceNo": "SPC/26-27/005",
+      "invoiceDate": "2026-07-09",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai, Tamil Nadu",
+      "shippingAddress": "RMZ Phase 2, Chennai, Tamil Nadu",
+      "customerGst": "33D4INSIGHT123",
+      "buyerPoNo": "PO-FROM-QUOT",
+      "despatchedThrough": "BY HAND",
+      "destination": "CHENNAI",
+      "projectDetails": "Material Supply",
+      "rentalDuration": "Minimum 1 Month",
+      "type": "Rental",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "logitech laptop",
+          "hsnSac": "997315",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 0,
+          "amount": 0
+        }
+      ],
+      "taxableValue": 0,
+      "cgstRate": 9,
+      "sgstRate": 9,
+      "igstRate": 0,
+      "cgstAmount": 0,
+      "sgstAmount": 0,
+      "igstAmount": 0,
+      "roundOff": 0,
+      "grandTotal": 0,
+      "amountInWords": "0 Rupees Only.",
+      "status": "Unpaid",
+      "receivedAmount": 0,
+      "id": "inv-1783587800711"
+    }
+  ],
+  "quotations": [
+    {
+      "id": "qot-1",
+      "quotNo": "SPC-Q/26-27/042",
+      "quotDate": "2026-06-27",
+      "customerId": "cust-2",
+      "customerName": "Hadron Infra Project Pvt Ltd",
+      "billingAddress": "Anna Nagar, Chennai",
+      "shippingAddress": "Anna Nagar, Chennai",
+      "contactPerson": "Mr. Vishnu",
+      "despatchedThrough": "BY HAND / COURIER",
+      "destination": "CHENNAI",
+      "projectDetails": "Material Supply",
+      "type": "Material",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "Logitech Headset H340 Stereo Wired Over Ear",
+          "make": "Logitech",
+          "qty": 10,
+          "unit": "Nos",
+          "rate": 2350,
+          "amount": 23500
+        }
+      ],
+      "subTotal": 23500,
+      "taxRate": 18,
+      "taxAmount": 4230,
+      "grandTotal": 27730,
+      "terms": {
+        "tax": "Tax inclusive.",
+        "payment": "100 % Advance along with PO.",
+        "transportation": "Extra.",
+        "delivery": "3 Days from the date of receipt of clear Techno Commercial Purchase Order.",
+        "validity": "3 days from the date of the proposal.",
+        "cancellation": "No Cancellation once the order has been placed within minimum."
+      },
+      "status": "Approved",
+      "version": 1
+    },
+    {
+      "id": "qot-2",
+      "quotNo": "SPC-Q/26-27/044",
+      "quotDate": "2026-07-06",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai",
+      "shippingAddress": "RMZ Phase 2, Chennai",
+      "contactPerson": "Mr. Mahendran",
+      "despatchedThrough": "BY HAND / COURIER",
+      "destination": "CHENNAI",
+      "projectDetails": "HP Z2 Tower Rental",
+      "rentalDuration": "Minimum 1 Month",
+      "type": "Rental",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP Z2 Tower G11 Workstation Intel Core Ultra 9 64GB Ram / NVIDIA RTX 5080 (16GB)",
+          "make": "HP",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 100,
+          "amount": 100
+        }
+      ],
+      "subTotal": 100,
+      "taxRate": 18,
+      "taxAmount": 18,
+      "grandTotal": 118,
+      "terms": {
+        "tax": "Tax additional applicable as per the saturation.",
+        "payment": "100 % Advance from the date of invoice.",
+        "delivery": "1 to 3 working days from the date of PO.",
+        "rentalDuration": "1 year minimum Locking period",
+        "software": "IT equipment’s will be supplied without any preloaded software and we are not responsible for any claim.",
+        "hardwares": "1. The entire responsibility of the products will be of your organization i.e. any Breakage / Theft / Burnt shall be charged extra at actual. 2. Incase of damage and burnt the amount will be inform after inspection of the product.",
+        "validity": "7 days from the date of the proposal.",
+        "cancellation": "No Cancellation once the order has been placed within minimum."
+      },
+      "status": "Approved",
+      "version": 1
+    },
+    {
+      "quotNo": "SPC-Q/26-27/003",
+      "quotDate": "2026-07-09",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai, Tamil Nadu",
+      "shippingAddress": "RMZ Phase 2, Chennai, Tamil Nadu",
+      "projectDetails": "Material Supply",
+      "rentalDuration": "",
+      "type": "Rental",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "logitech laptop",
+          "make": "HP",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 0,
+          "amount": 0
+        }
+      ],
+      "subTotal": 0,
+      "taxRate": 18,
+      "taxAmount": 0,
+      "grandTotal": 0,
+      "terms": {
+        "tax": "Tax additional applicable as per the saturation.",
+        "payment": "100 % Advance from the date of invoice.",
+        "delivery": "1 to 3 working days from the date of PO.",
+        "cancellation": "No Cancellation once the order has been placed within minimum."
+      },
+      "status": "Approved",
+      "version": 1,
+      "id": "qot-1783587794300"
+    }
+  ],
+  "dcs": [
+    {
+      "id": "dc-1",
+      "dcNo": "SPC-DC/26-27/009",
+      "dcDate": "2026-05-30",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "billingAddress": "RMZ Phase 2, Chennai",
+      "shippingAddress": "RMZ Phase 2, Chennai",
+      "customerGst": "33D4INSIGHT123",
+      "customerPhone": "9123456780",
+      "customerEmail": "mahendran@d4insight.com",
+      "contactPerson": "Mr. Mahendran",
+      "buyerPoNo": "PO-1274",
+      "buyerPoDate": "2026-05-27",
+      "despatchedThrough": "BY HAND",
+      "destination": "CHENNAI",
+      "projectDetails": "Material Supply",
+      "rentalDuration": "Minimum 1 Month",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP ProBook 440 G11 Laptops",
+          "hsnSac": "84713010",
+          "qty": 5,
+          "unit": "Nos"
+        },
+        {
+          "slNo": 2,
+          "description": "Logitech Headset H340 USB",
+          "hsnSac": "85176990",
+          "qty": 10,
+          "unit": "Nos"
+        }
+      ],
+      "serialNumbers": [
+        "1N45370LQ7",
+        "1N45370LDC"
+      ]
+    }
+  ],
+  "rdcs": [
+    {
+      "id": "rdc-1",
+      "rdcNo": "SPC-RDC/26-27/006",
+      "rdcDate": "2026-07-06",
+      "customerId": "cust-2",
+      "customerName": "Hadron Infra Project Pvt Ltd",
+      "billingAddress": "Anna Nagar, Chennai",
+      "shippingAddress": "Anna Nagar, Chennai",
+      "contactPerson": "Mr. Vishnu",
+      "complaintThrough": "Phone.",
+      "complaintDate": "2026-07-05",
+      "receivedThrough": "BY HAND",
+      "destination": "CHENNAI",
+      "projectDetails": "Rental Workstation",
+      "items": [
+        {
+          "slNo": 1,
+          "description": "HP Z2 Tower G11 Workstation",
+          "qty": 1,
+          "unit": "Nos",
+          "issuedQty": 1,
+          "returnedQty": 0,
+          "pendingQty": 1,
+          "damageQty": 0,
+          "missingQty": 0,
+          "remarks": "Returnable"
+        }
+      ],
+      "serialNumbers": [
+        "5CG9208225"
+      ],
+      "status": "Issued"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "srv-1",
+      "ticketNo": "SPC-SRV-1001",
+      "customerId": "cust-1",
+      "customerName": "D4 Insight Pvt Ltd",
+      "contactPerson": "Mr. Mahendran",
+      "phone": "9123456780",
+      "assetId": "ast-4",
+      "serialNumber": "5CG9208225",
+      "category": "Workstation",
+      "brand": "HP",
+      "model": "Z2 Tower G11",
+      "complaintDate": "2026-07-06",
+      "complaintDescription": "Workstation has no display, RAM error beep.",
+      "serviceEngineer": "Anand Selvam",
+      "status": "In Progress",
+      "warrantyStatus": "In Warranty",
+      "serviceCharges": 0
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv-1",
+      "name": "DDR5 16GB Laptop RAM",
+      "sku": "RAM-DDR5-16G",
+      "category": "Accessory",
+      "qty": 25,
+      "unit": "Nos",
+      "minQty": 5,
+      "lastUpdated": "2026-07-08"
+    },
+    {
+      "id": "inv-2",
+      "name": "Logitech USB Mouse B100",
+      "sku": "LOG-MSE-B100",
+      "category": "Consumable",
+      "qty": 50,
+      "unit": "Nos",
+      "minQty": 10,
+      "lastUpdated": "2026-07-08"
+    }
+  ],
+  "purchaseOrders": [],
+  "logs": [
+    {
+      "id": "log-1783607578199-l46e",
+      "timestamp": "2026-07-09T14:32:58.199Z",
+      "username": "Admin",
+      "role": "Admin",
+      "action": "Asset Registered",
+      "details": "Registered Asset SPC-AST-1005 - Lenovo Thinkpad14"
+    },
+    {
+      "id": "log-1783606664246-ofxe",
+      "timestamp": "2026-07-09T14:17:44.246Z",
+      "username": "Admin",
+      "role": "Admin",
+      "action": "Settings Updated",
+      "details": "Company settings, default tax, prefixes updated"
+    },
+    {
+      "id": "log-1783606281401-ihmb",
+      "timestamp": "2026-07-09T14:11:21.401Z",
+      "username": "Admin",
+      "role": "Admin",
+      "action": "Settings Updated",
+      "details": "Company settings, default tax, prefixes updated"
+    },
+    {
+      "id": "log-1783606247219-sl0r",
+      "timestamp": "2026-07-09T14:10:47.219Z",
+      "username": "Admin",
+      "role": "Admin",
+      "action": "Settings Updated",
+      "details": "Company settings, default tax, prefixes updated"
+    },
+    {
+      "id": "log-1783606243706-lfwq",
+      "timestamp": "2026-07-09T14:10:43.706Z",
+      "username": "Admin",
+      "role": "Admin",
+      "action": "Settings Updated",
+      "details": "Company settings, default tax, prefixes updated"
+    },
+    {
+      "id": "log-1783587800715-hhxy",
+      "timestamp": "2026-07-09T09:03:20.715Z",
+      "username": "Sales",
+      "role": "Sales",
+      "action": "Quotation Revised",
+      "details": "Revised Quote SPC-Q/26-27/003 status to Approved"
+    },
+    {
+      "id": "log-1783587800711-f2bs",
+      "timestamp": "2026-07-09T09:03:20.711Z",
+      "username": "Accounts",
+      "role": "Accounts",
+      "action": "Invoice Generated",
+      "details": "Generated tax invoice SPC/26-27/005 for D4 Insight Pvt Ltd - Grand Total Rs. 0"
+    },
+    {
+      "id": "log-1783587794301-9jmd",
+      "timestamp": "2026-07-09T09:03:14.301Z",
+      "username": "Sales",
+      "role": "Sales",
+      "action": "Quotation Generated",
+      "details": "Issued quote SPC-Q/26-27/003 to D4 Insight Pvt Ltd"
+    },
+    {
+      "id": "log-1783587712142-om05",
+      "timestamp": "2026-07-09T09:01:52.142Z",
+      "username": "Accounts",
+      "role": "Accounts",
+      "action": "Invoice Generated",
+      "details": "Generated tax invoice SPC/26-27/004 for D4 Insight Pvt Ltd - Grand Total Rs. 118"
+    },
+    {
+      "id": "log-1783587710916-q5mo",
+      "timestamp": "2026-07-09T09:01:50.916Z",
+      "username": "Sales",
+      "role": "Sales",
+      "action": "Quotation Revised",
+      "details": "Revised Quote SPC-Q/26-27/044 status to Approved"
+    },
+    {
+      "id": "log-1783587710530-d22g",
+      "timestamp": "2026-07-09T09:01:50.530Z",
+      "username": "Accounts",
+      "role": "Accounts",
+      "action": "Invoice Generated",
+      "details": "Generated tax invoice SPC/26-27/003 for D4 Insight Pvt Ltd - Grand Total Rs. 118"
+    },
+    {
+      "id": "log-1783587709409-h8fk",
+      "timestamp": "2026-07-09T09:01:49.409Z",
+      "username": "Sales",
+      "role": "Sales",
+      "action": "Quotation Revised",
+      "details": "Revised Quote SPC-Q/26-27/044 status to Approved"
+    },
+    {
+      "id": "log-1783587520176-9w1j",
+      "timestamp": "2026-07-09T08:58:40.176Z",
+      "username": "Store",
+      "role": "Store",
+      "action": "Asset Updated",
+      "details": "Updated specification/details of SPC-AST-0001"
+    },
+    {
+      "id": "log-1783587511491-dext",
+      "timestamp": "2026-07-09T08:58:31.491Z",
+      "username": "Rental",
+      "role": "Rental",
+      "action": "Rental Updated",
+      "details": "Updated Agreement SPC-RNT/26-27/001 (Status: Extended)"
+    },
+    {
+      "id": "log-1783587235211-0w92",
+      "timestamp": "2026-07-09T08:53:55.211Z",
+      "username": "Rental",
+      "role": "Rental",
+      "action": "Rental Booking Generated",
+      "details": "Created Agreement SPC-RNT/26-27/002 for D4 Insight Pvt Ltd reserving 1 machine(s)"
+    },
+    {
+      "id": "log-1783587019079-zbqr",
+      "timestamp": "2026-07-09T08:50:19.079Z",
+      "username": "Suresh Kumar",
+      "role": "Admin",
+      "action": "User Logged In",
+      "details": "Logged in successfully from web interface"
+    },
+    {
+      "id": "log-1",
+      "timestamp": "2026-07-09T08:49:57.596Z",
+      "username": "System",
+      "role": "Admin",
+      "action": "Database Initialized",
+      "details": "Default SP Network ERP system data seeded successfully"
+    }
+  ]
+}
